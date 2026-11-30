@@ -1,21 +1,20 @@
-CSE233 - Assignment 2 - Answers
-Name: Sondos Ahmed Ibrahim          ID:24100564
+Name: ammar mohamed (24100585)
 
 
 PART 1: WHAT EACH FILE DOES
 
 
-process_creation.c (Lab 5, Exercise 1)
+process_creation.c (Exercise 1)
 --------------------------------------
-This program makes a new process with fork().
+ makes a new process with fork().
 After fork() there are two processes:
   - the parent (the first process)
   - the child (a copy of the parent)
 Both of them run the code after fork().
 fork() gives a different number to each one:
   - 0 means: this is the child.
-  - a number bigger than 0 means: this is the parent.
-  - a number smaller than 0 means: fork failed.
+  -  number bigger than 0 means: this is the parent.
+  -  number smaller than 0 means: fork failed.
 The program checks this number with if / else.
 The child prints "This is the child process" and its PID.
 The parent prints "This is the parent process" and its PID.
@@ -23,7 +22,7 @@ If fork fails, it prints "Fork failed!".
 The two lines can come in any order, because both processes run at the same
 time.
 
-file1.c and file2.c (Lab 5, Exercise 5)
+file1.c and file2.c (Exercise 5)
 
 These two files make one program together.
   - file1.c has the function hello(). It prints "Hello from file1!".
